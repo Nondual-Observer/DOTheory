@@ -9,6 +9,12 @@ authors:
     orcid: "https://orcid.org/0009-0003-1670-8388"
 doi: 10.5281/zenodo.23481643
 identifiers:
+  - type: url
+    value: "https://hexagonmath.org/abs/2612.00140v1"
+    description: "Hexagon Mathematics Repository — Distinction Observable Theory (Part I, 172 pp.)"
+  - type: url
+    value: "https://hexagonmath.org/abs/2612.00141v1"
+    description: "Hexagon Mathematics Repository — Distinction Observable Theory (Part II, 94 pp.)"
   - type: doi
     value: 10.5281/zenodo.23481643
     description: "Zenodo Concept DOI for all Canonical Book Editions (resolves to latest)"
